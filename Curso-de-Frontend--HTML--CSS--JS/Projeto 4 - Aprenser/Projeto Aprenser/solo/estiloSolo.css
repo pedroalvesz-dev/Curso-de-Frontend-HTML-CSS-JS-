@@ -1,0 +1,224 @@
+    :root{
+        --primary-color: #FED001;
+    }
+
+    html{
+        font-size: 62.5%;
+        font-family:"Inter", sans-serif;
+        font-weight: 400;
+        
+    }
+
+    p,a{
+        font-size: 1.6rem;
+    }
+
+    .btn{
+        background-color: var(--primary-color);
+        padding: 2rem 5rem;
+        text-decoration: none;
+        color: black;
+        font-size: 1.9rem;
+        border-radius: 10px
+    }
+
+    .content_btn {
+        background-color: var(--primary-color);
+        padding: 2rem 5rem;
+        display: inline-block;
+        margin:3rem 3rem;
+        text-decoration: none;
+        color: #2a2a2a;
+        font-size: 1.7rem;
+    }
+
+    .AprenserLink{
+        text-decoration: none;
+        font-size: 5rem;
+        color: var(--primary-color);
+        font-family: "Inter", sans-serif;
+    }
+
+    .upper{
+        text-transform: uppercase;
+    }
+
+    .wrapperContainer-dark{
+        background-color: #2a2a2a;
+        color: #fafafa;
+    }
+
+    .wrapperContainer-light{
+        background-color: #fafafa;
+    }
+
+    .wrapperContainer_dark2{
+        background-color: #003464;
+        color: #fafafa;
+        
+    }
+
+    .wrapperContainer-hero{
+        background-image: linear-gradient(transparent,rgb(255, 255, 0));
+    }
+
+    .container{
+        max-width: 127.6rem;
+        margin: auto;
+        
+    }
+
+    .wrapperContainer{
+        padding: 1px;
+    }
+
+    .wrapperContainer-fixed{
+        position: sticky;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    .wrapperContainer-padded{
+        padding: 12rem;
+    }
+
+    nav a{
+        color: inherit;
+    }
+
+    .header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 3rem 1rem;
+    }
+
+    .header_nav ul{
+        display: flex;
+        gap: 1rem;
+        list-style-type: none;
+    }
+
+    .header_nav li{
+        border: 2px solid var(--primary-color);
+        color: var(--primary-color);
+        padding: 1.5em 1.5em;
+        
+    }
+
+    .header_nav a{
+    text-decoration: none;
+    padding: .75em 1.15em;
+    }
+
+    .header_nav li:hover{
+        background-color: black;
+    }
+
+    .heroBanner{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15rem;
+        
+    }
+
+    .header_content{
+        font-size: 2.8rem;
+    }
+
+    .Cursos{
+        text-align: center;
+    }
+
+    .cursos-Container{
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    h2{
+        font-size: 4rem;
+    }
+
+    .cursos_card img{
+        display: block;
+        width: 100%;    
+    }
+
+    .cursos_card{
+    flex: 1;
+
+    }
+
+    .cursos_card_content{
+        border:1px solid #ccc;
+        line-height: 1.9rem; 
+        padding: 2rem 1rem;
+        text-align: left;
+        border-top: 0;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .cursos_card_content h3{
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 0;
+    }
+
+    .cursos_card_content p{
+        font-size: 1.8rem;
+        line-height: 1.5;
+    }
+
+    .SchoolInformation{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9rem;
+        
+    }
+
+    .school h2{
+        text-transform: uppercase;
+        margin-top: 7rem;
+        font-size: 3.2rem;
+    }
+
+    .school p{
+        text-align: left ;
+        font-size: 1.7rem;
+        line-height: 3.1rem ;
+        letter-spacing: .1rem;
+    }
+    
+
+    .contacts{
+        text-align: center;
+        margin: 3.9rem 0;
+    }
+
+    .MyInformation{
+        text-align: right;
+        margin: 2rem 0;
+        font-size: 1.7rem;
+        font-weight: bold;
+        line-height: 2rem;
+        letter-spacing: 0.1rem;
+    }
+
+    .Serliv{
+        text-align: center;
+        padding: 1.3rem;
+        font-family: "Inter", sans-serif;
+
+    }
+
+    .Serliv{
+        font-size: 2.7rem;
+        color: whitesmoke;
+    }
+
+    .Serliv a{
+        color: inherit;
+    }

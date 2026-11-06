@@ -1,0 +1,167 @@
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 0;
+    margin: 0;
+    background-color: #162028;
+}
+
+.MainBOX{
+    background-image: url(../imagens/topo.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: auto;
+    height: 54rem;
+    width: 100em;  
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    
+}
+
+.links ul{
+    display: flex;
+    gap: 1em;
+    list-style-type: none;
+}
+
+.links li{
+    background-color: #162028;
+    padding: 1em;
+    border: 3px solid rgba(0, 128, 0, 0.615);
+
+}
+
+.links li a{
+    text-decoration: none;
+    pointer-events: painted;
+    cursor: grab;
+    color: white;
+}
+
+.links h1{
+    font-size: 3em;
+    color: azure;
+    text-shadow: 2px 2px 2px blue;
+}
+
+
+.links li:hover{
+    background-color: transparent;
+    border: transparent;
+    outline: 2px solid blue;
+}
+
+
+.ContentBox__Content{
+    background-color: rgba(0, 0, 0, 0.434);
+    width: 70em;
+    margin: auto;
+    text-align: center;
+    border: 2px solid aqua;
+    margin-bottom: 4em;
+}
+
+
+.ContentBox h2{
+    text-align: center;
+    font-size: 2em;
+    margin-top:0;
+    color: white;
+    text-shadow: 2px 2px 2px blue ;
+    margin: auto;
+    margin-bottom:0.5em ;
+    font-size: 2.5rem;
+    margin-top: 1em;
+    
+}
+
+.ContentBox__Content p{
+    width: 54rem;
+    text-align: center;
+    margin: auto;
+    line-height: 1.5em;
+    letter-spacing: 0.1em;
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+}
+
+.ContentImages{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3em;
+    gap: 2em;
+    background-color: rgba(240, 248, 255, 0.799);
+    width: fit-content;
+    margin: auto;
+    padding: 1em;
+    
+}
+
+.ContentImages  h3 p{
+    text-align: center;
+    margin: 0;
+    
+    
+}
+.ContentImages h3{
+    color: aliceblue;
+}
+
+.ContentImages p{
+    color:  #003d52;  
+}
+
+.ContentImages h3{
+    color: #003d52;
+    margin-bottom: 0;
+}
+
+.ContentImages img{
+    margin-right: 1em;
+}
+
+div{
+    border-right: 2px solid #121516;
+}
+
+.DetailsAndFashion{
+    text-align: center;
+}
+
+.DetailsAndFashion {
+    background-color: #6f8597;
+    width: fit-content;
+    margin: auto;
+}
+
+.Internal h1{
+    color: white;
+    margin-top: 5rem;
+    text-shadow: 2px 2px 2px blue ;
+}
+
+.Internal p{
+    width: 70rem;
+    text-align: center;
+    margin: auto;
+    color: rgba(255, 255, 255, 0.695);
+    font-size: 1.3rem;
+    line-height: 1.5em;
+    padding: 1em;
+}
+
+footer{
+    text-align: center;
+    margin-top: 2rem;
+    background-color: #39648879;
+    padding: 2rem;
+    font-size: 1.5rem;
+    color: white;
+}
