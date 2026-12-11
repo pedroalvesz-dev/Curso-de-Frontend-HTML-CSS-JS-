@@ -66,3 +66,18 @@ legend{
     color: white;
     cursor: pointer;
 }
+
+.actions{
+    display: flex;
+    gap: 1em;
+}
+
+.btn2{
+    background-color: rgb(56, 56, 153);
+    color: white;
+    cursor: pointer;
+}
+
+.btn--apagar{
+    background-color: rgb(128, 43, 56);
+}
