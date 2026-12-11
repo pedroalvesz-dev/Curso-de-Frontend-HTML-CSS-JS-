@@ -1,0 +1,236 @@
+    :root{
+        --primeiracor:#0d0a05;
+        --segundacor:#fdfd00fa;
+        --terceiracor:#eaa10ef4;
+        --quartacor:#030959;
+}
+
+html{
+    font-family: "Chewy", system-ui;
+    font-size: 62.5%;
+    font-weight: 400;
+}
+
+.TotalLine{
+    background-color: var(--primeiracor);
+    padding: 2rem;
+}
+
+.fixed{
+    position: sticky; 
+    top: 0;
+    left: 0;
+}
+
+.ToKnow{
+    background-image: radial-gradient(yellow,white);
+}
+
+.Courses{
+    background-color: #fafafa;
+}
+
+.School{
+    background-color: var(--quartacor)
+}
+
+.padding{
+    padding-top:1px;
+}
+
+.container{
+    max-width: 128.7rem;
+    margin: auto;
+    padding: 1px
+}
+
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.flor{
+    margin-top: 8rem;
+}
+
+.btn1{
+    font-size: 5.4rem;
+    text-decoration: none;
+    color:var(--segundacor)
+}
+
+.btn2{
+    font-size: 3.5rem;
+    text-decoration: none;
+    background-color:var(--terceiracor);
+    padding: 2rem;
+    color: var(--primeiracor);
+}
+
+.btn3{
+    font-size: 3rem;
+    text-decoration: none;
+    background-color: var(--terceiracor);
+    padding: 2rem;
+    color: var(--primeiracor);
+    text-align: center;
+    margin: auto;
+    display:block;
+    max-width: 20rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.btn4{
+    color: var(--terceiracor);
+}
+
+.contacts{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+    
+}
+
+.contacts li{
+    font-size: 2.5rem;
+}
+
+.contacts a{
+    color: var(--segundacor);
+    text-decoration: none;
+}
+
+.AlignedContent{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.MainPageInformation h1{
+    font-size: 5rem;
+    letter-spacing: 0.9;
+    line-height: 1.2;
+}
+
+span{
+    text-transform: uppercase;
+    font-size: 6.9rem;
+}
+
+.CoursesTogether{
+    display: flex;
+    gap: 1rem;
+    
+}
+
+.AssuntoPrincipal{
+    border-top: 0;
+    flex: 1;
+}
+
+.front img{
+    display:block;
+    margin: auto;  
+    width: 100%;
+
+}
+
+.improviso{
+    border:1px solid #ccc;
+    border-top: 0;
+    flex: 1;
+    margin: auto;
+    padding: 1rem;
+    padding-left: 2rem;
+}
+
+.improviso h3{
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.improviso p{
+    font-size:2rem;
+    text-align: left;
+    margin-top: 0;
+    letter-spacing: .1rem;
+    line-height: 1.5;
+}
+
+.title{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 5rem;
+}
+
+.schoolDisplayFlex{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    gap: 3rem;
+}
+
+.SchoolInformation h3{
+    font-size: 5.9rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.SchoolInformation p{
+    font-size: 2.7rem;
+    text-align: left;
+    color: rgba(245, 245, 245, 0.785);
+    line-height: 1.4;
+    margin-top: 0;
+}
+
+
+iframe{
+    margin: auto;
+    width: 100%;
+}
+
+.informacoesPessoais{
+    text-align: right;
+    font-size: 1.9rem;
+    margin: 2rem 0;
+}
+
+.PageOwner{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.714);
+    padding: 2rem;
+}
+
+.Pedro{
+    font-size: 2.5rem;
+    color: white;
+}
+
+.padding{
+    padding-bottom: 17rem;
+}
+
+.padding1{
+    padding: 11.9rem;
+}
+
+.padding2{
+    padding:15rem ;
+    
+}
+
+.padding3{
+    padding: 10rem;
+}
+
+.contacts3{
+      text-align: center;
+    font-size: 4.5rem;
+}
