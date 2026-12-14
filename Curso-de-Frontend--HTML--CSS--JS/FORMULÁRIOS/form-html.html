@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Formulario</title>
+
+    <style>
+        body{
+            padding-bottom: 100vh;
+        }
+
+        textarea{
+            resize: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <form action="">
+        <fieldset>
+            <legend>Introduçao</legend>
+            <label for="">Email</label>
+            <br>
+            <input maxlength="10"  type="email" name="email"  placeholder="digite um email valido" >
+                <br> <br>
+
+            <label for="filhos">Quantidade de filhos</label>
+                <br>  
+            <input type="number" id="filhos" 
+            min="0" max="1000">
+                <br> <br>
+                <input type="date" min="2025-01-15" max="2026-12-15">
+                    <br> <br>
+
+                    Possui atividade extra?
+                    <label >
+                        <input 
+                        type="radio" 
+                        name="atvExtra" value="s">
+                            Sim
+                    </label>
+                
+                <label >
+                    <input type="radio" 
+                    name="atvExtra" value="n">
+                    Não
+                </label>
+        
+        </fieldset>
+
+        <fieldset>
+                <legend>Área de interesse</legend>
+
+                <label >
+                    <input type="checkbox" 
+                    name="interesse" value="html">HTML
+                </label>
+
+                <label >
+                    <input type="checkbox"
+                    name="interesse" value="css">CSS
+                </label>
+
+                <label >
+                    <input type="checkbox"
+                    name="interesse" value="js">JAVASCRIPT
+                </label>
+
+                <label >
+                    <input type="checkbox"
+                    name="interesse" value="java">JAVA
+                </label>
+            
+                <label >
+                    <input type="checkbox"
+                    name="interesse" value="python">PYTHON
+                </label>
+
+                <br> <br>
+
+            <label >Escolha uma linguagem
+                <br>    
+                <select name="linguagem" required multiple size="8">
+                    <option value="" >Selecione uma opçao
+                        
+                    </option>
+
+                    <optgroup label="frontend">
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="js">JAVASCRIPT</option>
+                    </optgroup>
+                
+                    <optgroup label="backend">
+                        <option value="java">Java</option>
+                        <option value="python">PYTHON</option>
+                    </optgroup>
+                </select>
+                    <input type="text" list="linguagemList">
+                <datalist id="linguagemList">
+                    <option value="HTML"></option>
+                    <option value="CSS"></option>
+                    <option value="JAVASCRIPT"></option>
+                    <option value="JAVA"></option>
+                    <option value="PYTHON"></option>
+                    <option value="PHP"></option>
+                </datalist>
+            </label>
+                
+            </fieldset>
+            <br> 
+            
+            <fieldset>
+                <legend>mensagem</legend>
+                
+                <textarea name="msg"  cols="50" rows="8" maxlength="255" ></textarea>
+                <br> <br>
+                <textarea  cols="50" rows="8" readonly>
+CONTRATO DE UTILIZAÇAO
+    1.1 REGRA 1
+
+    1.2 REGRA 2
+                </textarea>
+                <label >
+                    <input type="checkbox" checked> Li e aceito o contrato
+                </label>
+
+                <br> <br>
+                <input type="file">
+            </fieldset>
+
+            <input type="hidden" value="abcdef123">
+            <br> <br>
+            <input type="submit" value="mandar">
+
+            <input type="button" value="button">
+            
+
+            <button type="submit" > <em> mandar com tag button</em></button>
+
+            <button type="button"> <b>botão</b ></button>
+
+            <input type="search">    
+
+            <br><br>
+
+            <input type="range" min="0" max="10" step=".5">
+                
+            <br> <br>
+            
+            <input type="time">
+                <br> <br>
+
+                <input type="color">
+
+    </form>
+
+</body>
+</html>
