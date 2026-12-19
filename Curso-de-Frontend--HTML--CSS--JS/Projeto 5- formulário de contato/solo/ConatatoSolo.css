@@ -1,0 +1,75 @@
+html{
+    background-color:#181818 ;
+    font-family: "Helvita Neue",Arial, sans-serif;
+    color: white;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+
+form{
+    width: 90%;
+    min-width: 28.1em;
+    max-width: 35em;
+    padding: 1em;
+    background-color: #0e1010;
+    margin: 0;
+}
+
+fieldset{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+label,
+input,
+textarea{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+
+label{
+    margin: .3em;
+    font-size: 1.3em;
+}
+input{
+    background-color:  rgba(0,0,0,.3);
+    border: 2px solid transparent;
+    border-bottom: 2px solid whitesmoke;
+    padding: 0.75em;
+    margin-bottom: 2.2em;
+    color: white;
+}
+
+textarea{
+    background-color: #151919b7;
+    border: 2px solid transparent;
+    border-bottom-color : whitesmoke;    
+
+}
+
+legend{
+    text-align: center;
+    font-size: 1.7em;
+    margin-bottom: 1em;
+    color: rgba(156, 180, 181, 0.622);
+}
+
+.btn{
+    margin-top: 1em;
+    background-color:#2a2727 ;
+    padding: .75em;
+    border: none;
+    color: white;
+}
+
+
