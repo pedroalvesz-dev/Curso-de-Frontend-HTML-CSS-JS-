@@ -50,6 +50,7 @@ input{
     color: white;
 }
 
+
 textarea{
     background-color: #151919b7;
     border: 2px solid transparent;
@@ -70,6 +71,20 @@ legend{
     padding: .75em;
     border: none;
     color: white;
+    cursor: pointer;
 }
 
+input:focus, textarea:focus{
+    outline: none;
+    color: white;
+}
 
+input:invalid:focus,
+textarea:invalid:focus{
+    border-bottom: 2px solid red;
+}
+
+input:valid:focus,
+textarea:valid:focus{
+    border-bottom: 2px solid green;
+}
