@@ -1,0 +1,91 @@
+html{
+    background-color:#3a68b7 ;
+    font-family: "Roboto", sans-serif;
+    color: white;
+    font-size: 62,5%;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+form{
+    width: 90%;
+    min-width: 28.1em;
+    max-width: 35em;
+    padding: 1.8em;
+    background-color: whitesmoke;
+    margin: 0;
+    color: black;
+    box-shadow: -10px 0 0 rgba(0, 0, 0, 0.3);
+}
+
+fieldset{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+label,
+input{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+legend{
+    color: #3a68b7;
+    text-align: center;
+    margin-bottom: 1em;
+    font-size: 1.5em;
+}
+
+
+input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.665);
+    margin: 1em;
+
+}
+
+input:focus{
+    outline: none;
+    border: 2px solid #3a68b7;
+    padding: .75em;
+}
+
+label{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: .75em;
+}
+
+button{
+    padding: 1.4em;
+    background-color: #3a68b7;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+}
+
+p{
+    font-size: 1.1em;
+}
+
+a{
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
+div{
+    display: flex;
+    justify-content: space-between;
+    align-items: space-evenly;
+}
