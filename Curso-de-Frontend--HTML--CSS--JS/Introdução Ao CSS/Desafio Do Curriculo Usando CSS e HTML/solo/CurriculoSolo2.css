@@ -13,8 +13,7 @@ body{
 .Information h1{
     background-color: #23334475;
     width: 65%;
-    min-width: 20em;
-    max-height: 45em;
+   
     text-align: center;
     margin: auto;
     margin-top: 1em;
@@ -22,13 +21,16 @@ body{
     color: whitesmoke ;
 }
 
+.Information{
+    display: flex;
+    flex-direction: column;
+}
+
 .Information p{
     text-align: center;
     background-color: #1b2a3a75;
     margin-top: 0;
     width: 65%;
-    min-width: 20em;
-    max-height: 45em;
     margin: auto;
     font-size: 1.5em;
     border-top: 2px solid #121212;
