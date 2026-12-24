@@ -47,17 +47,22 @@ legend{
 
 
 input{
+
     background-color: transparent;
     border: none;
     border-bottom: 1px solid rgba(0, 0, 0, 0.665);
     margin: 1em;
+    transition: padding-left .8s linear;
+    font-size: 1.1rem;
 
 }
 
 input:focus{
     outline: none;
     border: 2px solid #3a68b7;
-    padding: .75em;
+    padding: .5em 0;
+    padding-left: .3rem;
+
 }
 
 label{
@@ -88,4 +93,12 @@ div{
     display: flex;
     justify-content: space-between;
     align-items: space-evenly;
+}
+
+.form__paragrafo{
+    color: red;
+}
+
+.btn{
+    color: red;
 }
