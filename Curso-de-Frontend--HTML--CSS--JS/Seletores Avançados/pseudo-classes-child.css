@@ -1,0 +1,49 @@
+p:first-child{
+    color: red;
+}
+
+p:last-child{
+    color: orange;
+}
+
+p:nth-child(2){
+    background-color: blue;
+}
+
+p:first-of-type{
+    background-color: green;
+}
+
+p:last-of-type{
+    background-color: red;
+}
+
+p:nth-of-type(2){
+    text-decoration: underline;
+}
+/* 
+li:nth-child(1),
+li:nth-child(3),
+li:nth-child(5){
+    background-color: red;
+} */
+
+/* 
+li:nth-child(odd){
+    background-color: red;
+} */    
+
+/* li:nth-child(1),
+li:nth-child(4),
+li:nth-child(7),
+li:nth-child(10){
+    background-color: red;
+} */
+
+li:nth-child(3n - 2 ){
+    background-color: red;
+}
+
+p:nth-of-type(3n-2){
+    text-align: right;
+}
