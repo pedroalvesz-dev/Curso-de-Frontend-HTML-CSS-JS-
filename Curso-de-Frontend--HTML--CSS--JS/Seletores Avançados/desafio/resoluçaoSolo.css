@@ -1,0 +1,29 @@
+a[target="_blank"]::after{
+        content:"@";
+    color:green;
+}
+
+a[href$=".pdf"]::before{
+    content: "@";
+    color: orange;
+}
+
+input[type="checkbox"]:not(:disabled)+label{
+    color: green;
+}
+
+input[type="checkbox"]:disabled+label{
+    color: red;
+}
+
+input[type="checkbox"]:disabled+label{
+    color: blue;
+}
+
+ul > li li:nth-child(3){
+    background-color: orange;
+}
+
+ol > li li:nth-child(3){
+    background-color: orange;
+}
